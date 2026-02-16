@@ -1,0 +1,181 @@
+!DOCTYPE html
+html lang=pt-PT
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleStudio Dantas Oliveiratitle
+    
+    !-- Tailwind CSS --
+    script src=httpscdn.tailwindcss.comscript
+    
+    !-- Google Fonts Escolhi 'Josefin Sans' por ser parecida com a da imagem --
+    link rel=preconnect href=httpsfonts.googleapis.com
+    link rel=preconnect href=httpsfonts.gstatic.com crossorigin
+    link href=httpsfonts.googleapis.comcss2family=Josefin+Sanswght@300;400;600&family=Playfair+Displayital@1&display=swap rel=stylesheet
+    
+    !-- Ícones Lucide --
+    script src=httpsunpkg.comlucide@latestscript
+
+    style
+        body {
+            font-family 'Josefin Sans', sans-serif;
+        }
+        
+         Cor personalizada baseada na imagem 
+        .bg-studio-lilac {
+            background-color #CEacd2; 
+        }
+
+        .font-logo {
+            font-family 'Playfair Display', serif;
+        }
+
+         Efeito pontilhado do logo 
+        .dotted-circle {
+            background-image url(dataimagesvg+xml,%3csvg width='100%25' height='100%25' xmlns='httpwww.w3.org2000svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='100' ry='100' stroke='%239333ea' stroke-width='2' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'%3e%3csvg%3e);
+            border-radius 100px;
+        }
+    style
+head
+body class=bg-white flex flex-col min-h-screen
+
+    !-- HEADER  NAVEGAÇÃO --
+    header class=w-full bg-white py-4 px-6 mdpx-12 shadow-sm relative z-10
+        div class=max-w-7xl mx-auto flex justify-between items-center
+            
+            !-- Logo (Recriado com CSSSVG) --
+            !-- PARA MUDAR A LOGO Apague tudo dentro desta div e coloque sua tag img, ex img src=sua-logo.png class=w-32 --
+            div class=flex flex-col items-center group cursor-pointer
+                !-- AUMENTADO w-24h-24 mobile e w-32h-32 desktop (aprox 128px) --
+                !-- REMOVIDO classe 'dotted-circle' para manter o design limpo --
+                div class=relative w-24 h-24 mdw-32 mdh-32 flex items-center justify-center transition-transform duration-500 group-hoverrotate-12
+                    !-- Silhueta Bailarina SVG Simples (Aumentada proporcionalmente) --
+                    svg viewBox=0 0 24 24 fill=none stroke=currentColor stroke-width=1.5 stroke-linecap=round stroke-linejoin=round class=w-12 h-12 mdw-16 mdh-16 text-purple-600
+                        path d=M12 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z
+                        path d=M10.5 9c-.5 2.5-1.5 5-3 7
+                        path d=M13.5 9c.5 2.5 1.5 5 3 7
+                        path d=M12 6v6
+                        path d=M7 8l5-2 5 2
+                        path d=M4 18l2-2
+                        path d=M20 18l-2-2
+                    svg
+                div
+                div class=text-[10px] mdtext-xs text-purple-700 font-bold tracking-widest mt-1 text-center leading-tight
+                    STUDIObrDANTAS OLIVEIRA
+                div
+            div
+
+            !-- Menu Desktop --
+            nav class=hidden mdflex space-x-12 text-gray-800 font-medium text-lg
+                a href=#sobre class=hovertext-purple-600 transition-colorsSobre o Studioa
+                a href=#galeria class=hovertext-purple-600 transition-colorsGaleriaa
+                a href=#modalidades class=hovertext-purple-600 transition-colorsModalidadesa
+                a href=#contato class=hovertext-purple-600 transition-colorsContatoa
+            nav
+
+            !-- Botão Menu Mobile --
+            button id=mobile-menu-btn class=mdhidden text-gray-700 hovertext-purple-600 focusoutline-none
+                i data-lucide=menu class=w-8 h-8i
+            button
+        div
+
+        !-- Menu Mobile (Escondido por padrão) --
+        div id=mobile-menu class=hidden absolute top-full left-0 w-full bg-white shadow-lg flex-col items-center py-6 space-y-4 mdhidden border-t border-gray-100
+            a href=#sobre class=text-lg text-gray-700 hovertext-purple-600 w-full text-center py-2Sobre o Studioa
+            a href=#galeria class=text-lg text-gray-700 hovertext-purple-600 w-full text-center py-2Galeriaa
+            a href=#modalidades class=text-lg text-gray-700 hovertext-purple-600 w-full text-center py-2Modalidadesa
+            a href=#contato class=text-lg text-gray-700 hovertext-purple-600 w-full text-center py-2Contatoa
+        div
+    header
+
+    !-- MAIN  CONTEÚDO PRINCIPAL --
+    main class=flex-grow bg-studio-lilac flex items-center min-h-[600px]
+        div class=max-w-7xl mx-auto px-6 mdpx-12 w-full grid mdgrid-cols-2 gap-8 items-center
+            
+            !-- Texto --
+            div class=text-gray-900 space-y-6 pt-10 mdpt-0
+                h1 class=text-4xl mdtext-6xl font-medium mb-8Studio Dantas Oliveirah1
+                
+                ul class=space-y-3 text-xl mdtext-3xl font-light tracking-wide text-gray-800 opacity-80
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultBallet Pré Baby Classli
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultBallet Baby Classli
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultBallet Preliminarli
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultBallet Adultoli
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultGinástica Rítmicali
+                    li class=transform hovertranslate-x-2 transition-transform cursor-defaultDança Contemporâneali
+                ul
+            div
+
+            !-- Imagem Decorativa (Opcional - Adicionei para preencher o espaço se necessário, ou manter vazio como no design original) --
+            div class=hidden mdflex justify-end opacity-20 pointer-events-none
+                 svg viewBox=0 0 200 200 class=w-96 h-96 text-white animate-pulse
+                    path fill=currentColor d=M45,-75C58.3,-69.3,69.2,-59.3,77.3,-47.5C85.4,-35.7,90.7,-22.1,89.5,-8.9C88.3,4.3,80.6,17.1,71.6,28.3C62.6,39.5,52.3,49.1,41,56.7C29.7,64.3,17.4,69.9,4.4,70.6C-8.6,71.3,-22.3,67.1,-35.1,60.2C-47.9,53.3,-59.8,43.7,-68.8,31.7C-77.8,19.7,-83.9,5.3,-82.1,-8.1C-80.3,-21.5,-70.6,-33.9,-59.5,-42.6C-48.4,-51.3,-35.9,-56.3,-23.7,-62.7C-11.5,-69.1,0.4,-76.9,13.2,-78.9C26,-80.9,31.7,-69.3,45,-75Z transform=translate(100 100) 
+                svg
+            div
+        div
+    main
+
+    !-- FOOTER --
+    footer class=bg-white py-12 px-6 mdpx-12
+        div class=max-w-5xl mx-auto grid grid-cols-1 mdgrid-cols-2 gap-8
+            
+            !-- Coluna 1 Redes Sociais --
+            div class=bg-gray-10080 p-8 rounded-sm shadow-sm flex flex-col items-center justify-center text-center space-y-4
+                h3 class=text-xl font-semibold text-gray-800 mb-2Nossas redesh3
+                
+                a href=# class=flex items-center space-x-2 text-gray-700 hovertext-purple-600 transition-colors text-lg
+                    i data-lucide=instagram class=w-5 h-5i
+                    spanInstagramspan
+                a
+                
+                a href=# class=flex items-center space-x-2 text-gray-700 hovertext-blue-600 transition-colors text-lg
+                    i data-lucide=facebook class=w-5 h-5i
+                    spanFacebookspan
+                a
+
+                div class=mt-8 pt-6 text-sm text-gray-500 font-light border-t border-gray-300 w-full
+                    Desenvolvido por Matt Vieira
+                div
+            div
+
+            !-- Coluna 2 Localização --
+            div class=bg-gray-10080 p-8 rounded-sm shadow-sm text-center
+                h3 class=text-xl font-semibold text-gray-800 mb-4Nossa localizaçãoh3
+                
+                !-- Placeholder do Mapa (Cinza como na imagem, mas pronto para iframe) --
+                div class=w-full h-40 bg-gray-300 rounded-sm overflow-hidden relative group
+                    iframe 
+                        src=httpswww.google.commapsembedpb=!1m18!1m12!1m3!1d3657.197587029584!2d-46.65207798440698!3d-23.561332767472064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1626888000000!5m2!1spt-BR!2sbr 
+                        width=100% 
+                        height=100% 
+                        style=border0; filter grayscale(100%); 
+                        allowfullscreen= 
+                        loading=lazy
+                        class=group-hoverfilter-none transition-all duration-300
+                    iframe
+                    div class=absolute inset-0 flex items-center justify-center pointer-events-none bg-gray-300 bg-opacity-20 group-hoverbg-opacity-0 transition-all
+                        !-- Camada de overlay opcional --
+                    div
+                div
+                p class=mt-4 text-gray-600 text-smRua das Flores, 123 - Centrop
+            div
+
+        div
+    footer
+
+    !-- Script para inicializar ícones e menu mobile --
+    script
+         Inicializa ícones Lucide
+        lucide.createIcons();
+
+         Lógica do Menu Mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () = {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+    script
+body
+html

@@ -1,0 +1,22 @@
+@import url("styles/reset.css");
+@import url("styles/header.css");
+@import url("styles/fonts.css");
+
+:root{
+    /* Fontes*/
+    --font-principal: "Jost";
+    --font-secundaria: "Pacifico";
+
+    /* Cores */
+    --branco: #FFFFFF;
+    --cor-fundo: rgba(135, 52, 159, 0.46);
+    --cor-texto-principal: #000000;
+}
+
+body{
+    background-color: var(--cor-fundo);
+    color: var(--cor-um);
+    font-family: var(--font-principal);
+    font-size: 1rem;
+    font-weight: 400;
+}
